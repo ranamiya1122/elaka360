@@ -1,0 +1,22 @@
+:root{--bg:#f6f8f5;--fg:#17261c;--card:#fff;--pri:#1f7a4d;--mut:#5b6b60;--bd:#dbe3dc;--warn:#9a5b00}
+@media(prefers-color-scheme:dark){:root{--bg:#101712;--fg:#e8f0ea;--card:#18221b;--pri:#4cc088;--mut:#9fb2a5;--bd:#2a382e;--warn:#e0a24a}}
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans Bengali",system-ui,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+header{background:var(--pri);color:#fff;padding:20px 16px}header h1{margin:0;font-size:1.6rem}header p{margin:4px 0 0;opacity:.95}
+main{max-width:720px;margin:0 auto;padding:16px}
+input,select,button{font:inherit;width:100%;padding:12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--fg)}
+.row{display:flex;gap:8px;margin:8px 0}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.cat{padding:12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);text-align:center;cursor:pointer}
+.cat.on{border-color:var(--pri);outline:2px solid var(--pri)}.cat.off{opacity:.55;cursor:default}.cat small{display:block;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin:10px 0}
+.card h3{margin:0 0 4px}.meta{color:var(--mut);font-size:.9rem}
+.tag{display:inline-block;font-size:.8rem;padding:2px 8px;border-radius:99px;border:1px solid var(--bd);margin-right:4px}.tag.warn{color:var(--warn);border-color:var(--warn)}
+a{color:var(--pri)}.btn{display:inline-block;padding:8px 12px;border:1px solid var(--pri);border-radius:8px;text-decoration:none;margin:4px 4px 0 0}
+details summary{cursor:pointer;color:var(--pri);margin-top:6px}footer{padding:20px 16px;text-align:center;color:var(--mut);font-size:.9rem}
+
+header h1{display:flex;align-items:center}h2{font-size:1.05rem;margin:14px 0 6px}
+.hs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}.chip{flex:0 0 150px;border:1px solid var(--bd);background:var(--card);border-radius:12px;padding:8px;cursor:pointer}
+.chip .ph{height:56px;margin-bottom:6px}.chip b{font-size:.9rem}
+.ph{height:90px;border-radius:10px;margin-bottom:8px;display:flex;align-items:center;justify-content:center;font-size:2rem;background:linear-gradient(135deg,#cfe9d8,#9fd0b4);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}@media(prefers-color-scheme:dark){.ph{background:linear-gradient(135deg,#27402f,#1d3326)}}
+.btn,.cat,.chip{min-height:44px}
